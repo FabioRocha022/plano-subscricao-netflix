@@ -70,7 +70,7 @@ div{
     text-align: center;
     border-radius: 10px;
     cursor: pointer;
-    width: 80vh;
+    min-width: 64vh;
     min-height: 50px;
     font-size: 1.2em;
     border: none;
