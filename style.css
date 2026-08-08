@@ -19,10 +19,11 @@ header{
     text-decoration: none;
     max-width: 100px;
     padding: 5px;
-    display: inline-block;
-    float: right;
-    align-items: right;
-    justify-content: flex-end;
+    position: sticky;
+    left: 94vw;
+}
+nav{
+    margin-bottom: 5px;
 }
 .login:hover{
     background: rgba(31, 30, 30, 0.539);
@@ -39,7 +40,7 @@ html, body{
     font-family: var(--fonte1);
     color: #767676;
 }
-#principal{
+main {
     max-width: 600px;
     margin: auto;
     background-color: black;
