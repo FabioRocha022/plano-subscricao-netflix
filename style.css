@@ -4,6 +4,13 @@
     margin: 0px;
     padding: 0px;
 }
+
+@media (max-width: 768px) {
+    .login{
+        display: none;
+    }
+}
+
 :root{
     --fonte1:"Poppins", "Roboto", Verdana, sans-serif 
 }
