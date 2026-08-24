@@ -9,6 +9,10 @@
     .login{
         display: none;
     }
+
+    .netflix{
+        display: none;
+    }
 }
 
 :root{
@@ -78,7 +82,7 @@ div{
     text-align: center;
     border-radius: 10px;
     cursor: pointer;
-    min-width: 64vh;
+    width: 90%;
     min-height: 50px;
     font-size: 1.2em;
     border: none;
@@ -114,11 +118,9 @@ div{
     border-radius: 10px 10px 0px 0px;
 }
 .netflix{
-    height: auto;
-    max-width: 180px;
-    margin-left: 150px;
+    width: 10%;
+    margin-left: 15px;
     margin-top: 10px;
-    display: inline;
 }
 footer{
     background-color: black;
